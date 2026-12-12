@@ -156,7 +156,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
-![Uploading WhatsApp Image 2026-12-11 at 3.24.18 PM.jpeg…]()
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-11 at 3 24 18 PM" src="https://github.com/user-attachments/assets/3a8e93fc-eeac-4585-be8e-db9c5da24462" />
+
 
 
 ## Viva-Voce Questions
